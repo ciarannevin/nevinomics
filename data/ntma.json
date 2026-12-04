@@ -1,7 +1,7 @@
 {
- "as_of": "2026-10",
+ "as_of": "2026-11",
  "source_url": "https://www.ntma.ie/business-areas/funding-and-debt-management/statistics",
- "total_bn": 218.01,
+ "total_bn": 217.55,
  "instruments": [
   {
    "label": "Government Bonds",
@@ -13,11 +13,11 @@
   },
   {
    "label": "Ireland State Savings",
-   "value_bn": 19.32
+   "value_bn": 19.4
   },
   {
    "label": "Short Term Paper",
-   "value_bn": 13.0
+   "value_bn": 12.69
   },
   {
    "label": "Other Medium/Long Term Debt",
@@ -25,7 +25,7 @@
   },
   {
    "label": "Borrowing from Ministerial Funds",
-   "value_bn": 5.9
+   "value_bn": 5.66
   }
  ]
 }
