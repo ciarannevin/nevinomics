@@ -1,11 +1,6 @@
 {
  "cpi": [
   {
-   "month": "2021-10",
-   "value": 4.9,
-   "mom": 0.7
-  },
-  {
    "month": "2021-11",
    "value": 5.3,
    "mom": 0.6
@@ -304,14 +299,14 @@
    "month": "2026-10",
    "value": 4.3,
    "mom": 0.7
+  },
+  {
+   "month": "2026-11",
+   "value": 4.2,
+   "mom": -0.3
   }
  ],
  "hicp": [
-  {
-   "month": "2021-10",
-   "value": 5.1,
-   "mom": 0.8
-  },
   {
    "month": "2021-11",
    "value": 5.4,
@@ -611,16 +606,17 @@
    "month": "2026-10",
    "value": 4.2,
    "mom": 0.7
+  },
+  {
+   "month": "2026-11",
+   "value": 4.1,
+   "mom": -0.3
   }
  ],
  "core": {
   "excl_energy": {
    "label": "Overall index excluding energy",
    "series": [
-    {
-     "month": "2021-10",
-     "value": 3.4
-    },
     {
      "month": "2021-11",
      "value": 3.4
@@ -860,16 +856,16 @@
     {
      "month": "2026-10",
      "value": 3.1
+    },
+    {
+     "month": "2026-11",
+     "value": 3.2
     }
    ]
   },
   "excl_tobacco": {
    "label": "Overall index excluding tobacco",
    "series": [
-    {
-     "month": "2021-10",
-     "value": 4.9
-    },
     {
      "month": "2021-11",
      "value": 5.3
@@ -1109,40 +1105,38 @@
     {
      "month": "2026-10",
      "value": 4.3
+    },
+    {
+     "month": "2026-11",
+     "value": 4.3
     }
    ]
   }
  },
  "cpi_groups": {
-  "month": "2026-10",
+  "month": "2026-11",
   "groups": [
    {
     "group": "Housing, water, electricity, gas and other fuels",
-    "rate": 10.7,
+    "rate": 10.2,
     "min5": -2.5,
     "max5": 27.7
    },
    {
     "group": "Transport",
-    "rate": 9.0,
+    "rate": 8.5,
     "min5": -4.5,
     "max5": 20.3
    },
    {
     "group": "Alcoholic beverages, tobacco and narcotics",
-    "rate": 4.4,
+    "rate": 4.8,
     "min5": 2.0,
     "max5": 10.8
    },
    {
-    "group": "Clothing and footwear",
-    "rate": 4.4,
-    "min5": -8.1,
-    "max5": 9.0
-   },
-   {
     "group": "All Items",
-    "rate": 4.3,
+    "rate": 4.2,
     "min5": 0.7,
     "max5": 9.3
    },
@@ -1154,86 +1148,96 @@
    },
    {
     "group": "Restaurants and accommodation services",
-    "rate": 3.1,
+    "rate": 3.3,
     "min5": 2.2,
     "max5": 8.8
    },
    {
+    "group": "Clothing and footwear",
+    "rate": 2.8,
+    "min5": -8.1,
+    "max5": 9.0
+   },
+   {
     "group": "Information and communication",
-    "rate": 2.1,
+    "rate": 2.2,
     "min5": -0.1,
     "max5": 3.9
    },
    {
+    "group": "Recreation, sport and culture",
+    "rate": 2.0,
+    "min5": -0.1,
+    "max5": 17.2
+   },
+   {
     "group": "Health",
-    "rate": 1.8,
+    "rate": 1.5,
     "min5": -0.3,
     "max5": 3.5
    },
    {
     "group": "Furnishings, household equipment and routine household maintenance",
-    "rate": 1.2,
+    "rate": 1.1,
     "min5": -1.5,
     "max5": 4.8
    },
    {
     "group": "Food and non-alcoholic beverages",
-    "rate": 0.9,
+    "rate": 0.8,
     "min5": 0.1,
     "max5": 13.1
    },
    {
-    "group": "Recreation, sport and culture",
-    "rate": 0.7,
-    "min5": -0.1,
-    "max5": 17.2
-   },
-   {
     "group": "Education services",
-    "rate": -0.6,
+    "rate": -0.7,
     "min5": -9.7,
     "max5": 8.9
    }
   ]
  },
  "contributions": {
-  "month": "2026-10",
+  "month": "2026-11",
   "groups": [
    {
     "group": "Housing, Water, Electricity, Gas and Other Fuels",
-    "contribution": 1.66
+    "contribution": 1.57
    },
    {
     "group": "Transport",
-    "contribution": 0.99
+    "contribution": 0.93
    },
    {
     "group": "Restaurants and Accommodation Services",
-    "contribution": 0.61
+    "contribution": 0.64
    },
    {
     "group": "Personal Care, Social Protection and Miscellaneous Goods and Services",
     "contribution": 0.22
    },
    {
-    "group": "Clothing and Footwear",
-    "contribution": 0.2
-   },
-   {
     "group": "Insurance and Financial Services",
-    "contribution": 0.2
+    "contribution": 0.18
    },
    {
     "group": "Alcoholic Beverages and Tobacco",
-    "contribution": 0.15
+    "contribution": 0.16
    },
    {
-    "group": "Food and Non-Alcoholic Beverages",
+    "group": "Recreation, Sport and Culture",
+    "contribution": 0.14
+   },
+   {
+    "group": "Clothing and Footwear",
     "contribution": 0.12
    },
    {
+    "group": "Food and Non-Alcoholic Beverages",
+    "contribution": 0.09
+   },
+   {
     "group": "Health",
-    "contribution": 0.1
+    "contribution": 0.09
    },
    {
     "group": "Information and Communication",
@@ -1241,11 +1245,7 @@
    },
    {
     "group": "Furnishings, Household Equipment and Routine Household Maintenance",
-    "contribution": 0.06
-   },
-   {
-    "group": "Recreation, Sport and Culture",
-    "contribution": 0.06
+    "contribution": 0.05
    },
    {
     "group": "Education Services",
