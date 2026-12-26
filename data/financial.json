@@ -1,6 +1,6 @@
 {
  "meta": {
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-26",
   "ecb_keys": {
    "fm_dfr": "FM/D.U2.EUR.4F.KR.DFR.LEV",
    "fm_mro": "FM/D.U2.EUR.4F.KR.MRR_FR.LEV",
@@ -214,6 +214,10 @@
    {
     "date": "2026-12-23",
     "value": 2.75
+   },
+   {
+    "date": "2026-12-26",
+    "value": 2.75
    }
   ],
   "mro": [
@@ -395,6 +399,10 @@
    },
    {
     "date": "2026-12-23",
+    "value": 2.9
+   },
+   {
+    "date": "2026-12-26",
     "value": 2.9
    }
   ]
