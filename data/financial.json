@@ -1,6 +1,6 @@
 {
  "meta": {
-  "fetched": "2027-01-01",
+  "fetched": "2027-01-02",
   "ecb_keys": {
    "fm_dfr": "FM/D.U2.EUR.4F.KR.DFR.LEV",
    "fm_mro": "FM/D.U2.EUR.4F.KR.MRR_FR.LEV",
@@ -216,7 +216,7 @@
     "value": 2.75
    },
    {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "value": 2.75
    }
   ],
@@ -402,7 +402,7 @@
     "value": 2.9
    },
    {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "value": 2.9
    }
   ]
